@@ -1,0 +1,59 @@
+{
+  "model": "plasma_and_ultrasonic_refractive_v1",
+  "seed": 42,
+  "units": "SI",
+  "route_B_plasma": {
+    "spot_radius_um": 25.0,
+    "cases": [
+      {
+        "n_voxels": 2000,
+        "rep_rate_kHz": 120.0,
+        "fs_100fs_pulse_uJ": 98.17,
+        "fs_avg_power_W": 11.78,
+        "ns_5ns_pulse_mJ": 9.817,
+        "ns_avg_power_W": 1178.1
+      },
+      {
+        "n_voxels": 10000,
+        "rep_rate_kHz": 600.0,
+        "fs_100fs_pulse_uJ": 98.17,
+        "fs_avg_power_W": 58.9,
+        "ns_5ns_pulse_mJ": 9.817,
+        "ns_avg_power_W": 5890.5
+      }
+    ]
+  },
+  "route_D_ultrasonic_delta_n": [
+    {
+      "spl_db": 130,
+      "dp_peak_pa": 89.44,
+      "delta_n": 1.7156759816703052e-07,
+      "phase_shift_rad_2cm": 0.04053,
+      "raman_nath_1st_order_eff": 0.00041058872107445403
+    },
+    {
+      "spl_db": 145,
+      "dp_peak_pa": 502.97,
+      "delta_n": 9.647955051297322e-07,
+      "phase_shift_rad_2cm": 0.22789,
+      "raman_nath_1st_order_eff": 0.012983955401708512
+    },
+    {
+      "spl_db": 155,
+      "dp_peak_pa": 1590.54,
+      "delta_n": 3.0509512725026204e-06,
+      "phase_shift_rad_2cm": 0.72067,
+      "raman_nath_1st_order_eff": 0.12983955401708525
+    },
+    {
+      "spl_db": 165,
+      "dp_peak_pa": 5029.73,
+      "delta_n": 9.647955051297323e-06,
+      "phase_shift_rad_2cm": 2.27894,
+      "raman_nath_1st_order_eff": 0.34
+    }
+  ],
+  "analytic_checks": {
+    "spl_94db_1pa": "PASS"
+  }
+}

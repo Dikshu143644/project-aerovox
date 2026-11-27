@@ -1,0 +1,32 @@
+{
+  "model": "photometric_link_and_etendue_v1",
+  "seed": 42,
+  "units": "SI",
+  "viewing_geometry": {
+    "d_view_m": 1.5,
+    "d_pupil_m": 0.004,
+    "omega_pupil_sr": 5.585053606381854e-06
+  },
+  "single_1mm_voxel_target": {
+    "luminance_cd_m2": 300.0,
+    "intensity_cd": 0.0003,
+    "radiant_intensity_W_sr": 4.392386530014641e-07,
+    "isotropic_power_W": 5.519635701768304e-06,
+    "photons_s_at_pupil": 6792252.996973167
+  },
+  "scattering_comparison": {
+    "mie_10um_particle_sigma_m2": 1.5707963267948967e-10,
+    "mie_10um_required_irradiance_W_m2": 35139.09224011713,
+    "clean_air_1mm3_sigma_m2": 1.2770400000000001e-14,
+    "mie_over_clean_air_gain": 12300.290725387587
+  },
+  "cgh_etendue_barrier": {
+    "sbp_required_10cm_120deg": 56923010598.330795,
+    "slm_4k_pixels": 8294400,
+    "sbp_deficit_factor": 6862.824387337336
+  },
+  "analytic_checks": {
+    "rayleigh_r6_scaling": "PASS",
+    "mie_geometric_limit": "PASS"
+  }
+}

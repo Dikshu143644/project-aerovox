@@ -1,0 +1,66 @@
+{
+  "model": "particle_trap_scan_kinematics_v1",
+  "seed": 42,
+  "units": "SI",
+  "target_globe_diameter_m": 0.1,
+  "surface_area_m2": 0.031415926535897934,
+  "refresh_hz": 60.0,
+  "analytic_circle_1cm_60Hz_accel_m_s2": 1421.2230337568672,
+  "configs": [
+    {
+      "pitch_mm": 2.0,
+      "L_full_globe_m": 15.708,
+      "L_sparse_wireframe_m": 6.409,
+      "A1_photophoretic": {
+        "v_eff_m_s": 1.9364916731037085,
+        "l_frame_m": 0.032274861218395144,
+        "N_particles_full_globe": 487,
+        "N_particles_sparse": 199
+      },
+      "A2_acoustic_MATD": {
+        "v_eff_m_s": 2.5,
+        "l_frame_m": 0.041666666666666664,
+        "N_particles_full_globe": 377,
+        "N_particles_sparse": 154
+      }
+    },
+    {
+      "pitch_mm": 3.0,
+      "L_full_globe_m": 10.472,
+      "L_sparse_wireframe_m": 6.409,
+      "A1_photophoretic": {
+        "v_eff_m_s": 1.9364916731037085,
+        "l_frame_m": 0.032274861218395144,
+        "N_particles_full_globe": 325,
+        "N_particles_sparse": 199
+      },
+      "A2_acoustic_MATD": {
+        "v_eff_m_s": 2.5,
+        "l_frame_m": 0.041666666666666664,
+        "N_particles_full_globe": 252,
+        "N_particles_sparse": 154
+      }
+    },
+    {
+      "pitch_mm": 5.0,
+      "L_full_globe_m": 6.283,
+      "L_sparse_wireframe_m": 6.409,
+      "A1_photophoretic": {
+        "v_eff_m_s": 1.9364916731037085,
+        "l_frame_m": 0.032274861218395144,
+        "N_particles_full_globe": 195,
+        "N_particles_sparse": 199
+      },
+      "A2_acoustic_MATD": {
+        "v_eff_m_s": 2.5,
+        "l_frame_m": 0.041666666666666664,
+        "N_particles_full_globe": 151,
+        "N_particles_sparse": 154
+      }
+    }
+  ],
+  "analytic_checks": {
+    "centripetal_60Hz_1cm": "PASS",
+    "sphere_radius_norm": "PASS"
+  }
+}

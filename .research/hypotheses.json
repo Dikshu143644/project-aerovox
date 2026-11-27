@@ -1,0 +1,74 @@
+[
+  {
+    "id": "H-G2",
+    "route": "G",
+    "title": "Hybrid 40 kHz Multi-Node Standing-Wave Lattice + Fast Galvo RGB Laser (Top Particle-Assisted)",
+    "status": "PLAUSIBLE",
+    "confidence": 0.82,
+    "barrier": "Requires 32-128 EPS/K1 beads at >=8.6 mm spacing + global O(1) phase dither + IR/ToF proximity mute (<115 dB SPL); sparse wireframe rather than solid surface"
+  },
+  {
+    "id": "H-A2",
+    "route": "A",
+    "title": "Multimodal Acoustic Trap Display (Hirayama 40 kHz MATD)",
+    "status": "PLAUSIBLE",
+    "confidence": 0.78,
+    "barrier": "6.91 cm/frame max path at 160 dB SPL (v_lat=4.15 m/s) -> 35-150x single-particle deficit for 10 cm 60 Hz globe; N_p focal splitting collapses <1g before N_p=64"
+  },
+  {
+    "id": "H-E1",
+    "route": "E",
+    "title": "Aerial Retroreflective / pAIRR Real-Image Optics (Top External-Optics, Fails Free-Space Rule)",
+    "status": "DEMONSTRATED",
+    "confidence": 0.85,
+    "barrier": "Requires >=62-79 cm external half-mirror/retroreflector plate outside viewing volume (eta=7.7-19.3%, zero 360 deg rear occlusion)"
+  },
+  {
+    "id": "H-A1",
+    "route": "A",
+    "title": "Photophoretic Optical Trap Scanning (Smalley-type)",
+    "status": "PLAUSIBLE",
+    "confidence": 0.70,
+    "barrier": "Single-particle speed 1.8-3.0 m/s -> 315-1047x deficit (needs N=315-1048 traps); fails at air drafts >0.5-1.0 m/s and thermal plume 0.3-0.7 m/s"
+  },
+  {
+    "id": "H-B1",
+    "route": "B",
+    "title": "Femtosecond Laser-Induced Air Plasma (Best Particle-Free, Open-Air VETOED)",
+    "status": "BLOCKED(safety-mpe-o3-monochrome-and-59w-fs-power)",
+    "confidence": 0.65,
+    "barrier": "N2/O2 monochrome blue-white (no RGB); 11.8-58.9 W fs @ 120-600 kHz; NOHD 10-22 m (448-16662x MPE breach); O3 0.1 ppm in 0.7-3.6 min; 95-108 dB shock"
+  },
+  {
+    "id": "H-C1",
+    "route": "C",
+    "title": "Two-Step Upconversion (Doped ZBLAN / Rb Vapour / Open-Air UCNP)",
+    "status": "BLOCKED(enclosure-violation-and-980nm-ucnp-mpe-breach)",
+    "confidence": 0.45,
+    "barrier": "ZBLAN/Rb require glass enclosure; open-air NaYF4:Yb,Er/Tm @ 980 nm yields 0.0019 cd/m2 & breaches 980 nm MPE by >5e8x under 8.3 us scan"
+  },
+  {
+    "id": "H-F1",
+    "route": "F",
+    "title": "Laminar Aerosol Curtain / Vortex-Ring Mist",
+    "status": "BLOCKED(planar-topology-and-evaporation-vs-haze-catch22)",
+    "confidence": 0.40,
+    "barrier": "1-3 um water evaporates in 1.6-14.3 ms; glycol builds room haze; 10 cm 3D volume reaches optical depth tau=1.0-3.0 (opaque cloud)"
+  },
+  {
+    "id": "H-D1",
+    "route": "D",
+    "title": "Ultrasonic Refractive-Index Gradient (Gladstone-Dale)",
+    "status": "BLOCKED(ewald-sphere-momentum-mismatch-and-sub-ppm-delta-n)",
+    "confidence": 0.35,
+    "barrier": "delta-n <= 9.65e-6 at 165 dB SPL; wide-angle Bragg scatter needs 334 MHz (attenuates in um); Fresnel R <= 2.3e-11 (>400x dimmer than air Rayleigh)"
+  },
+  {
+    "id": "H-H1",
+    "route": "H",
+    "title": "Bioluminescence / Chemiluminescence Micro-Emitters (Paper Only)",
+    "status": "BLOCKED(photometric-luminance-and-kinetics-limit)",
+    "confidence": 0.25,
+    "barrier": "0.04-3.02 cd/m2 (99-7500x below 300 cd/m2); enzyme cycle >=25-625 ms fails 60 Hz; permanent Safety VETO on aerosolisation"
+  }
+]

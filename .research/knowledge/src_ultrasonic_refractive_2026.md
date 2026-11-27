@@ -1,0 +1,5 @@
+# Source Note: Ultrasonic Refractive-Index Gradients in Free Air (2025–2026 Survey)
+- **Query / Scope:** "March 2026 feasibility study on ultrasonically induced refractive-index gradients in free air" & acousto-optic / ultrasonic GRIN air displays
+- **Retrieved:** 2026-11-28 | **Status:** SPECULATIVE / VERIFIED_BARRIER (exact March 2026 preprint DOI not uniquely resolved in web index; physical mechanism evaluated from first principles)
+- **Summary (5 lines):** High-intensity 40 kHz–1 MHz ultrasound (145–165 dB SPL) induces air density perturbations via Gladstone-Dale ($\Delta n \approx 10^{-6}$ to $10^{-5}$). Sufficient for Raman-Nath phase modulation ($\sim 0.1$–$2\text{ rad}$ over cm paths) or Schlieren imaging, but wide-angle ($>30^\circ$) Bragg scatter requires $>300\text{ MHz}$ ultrasound (attenuated in $\mu\text{m}$ in air). Fresnel reflection at a shock front is $\le 2.3 \times 10^{-11}$, $>400\times$ dimmer than clean-air Rayleigh scatter.
+- **Key Limits:** `BLOCKED(ewald-sphere-momentum-mismatch-and-sub-ppm-delta-n)`: cannot render wide-angle open-air voxels without a rear Schlieren knife-edge.

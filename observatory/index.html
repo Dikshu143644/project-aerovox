@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AEROVOX // AERIAL-VOXEL Live 3D Observatory</title>
+  <link rel="stylesheet" href="/src/style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/vendor/three/build/three.module.js",
+      "three/addons/": "/vendor/three/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+    <header class="topbar">
+      <div class="brand">
+        <span class="pulse-dot" id="sse-dot"></span>
+        <div>
+          <div class="title">AEROVOX // AERIAL-VOXEL OBSERVATORY</div>
+          <div class="subtitle">FREE-SPACE VOLUMETRIC DISPLAY MISSION CONTROL</div>
+        </div>
+      </div>
+      <div class="metrics-strip">
+        <div class="metric"><span class="k">PHASE</span><span class="v" id="m-phase">P0</span></div>
+        <div class="metric"><span class="k">AGENTS</span><span class="v" id="m-agents">0</span></div>
+        <div class="metric"><span class="k">HYPOTHESES</span><span class="v" id="m-hyps">0</span></div>
+        <div class="metric"><span class="k">LEDGER</span><span class="v" id="m-events">0</span></div>
+        <div class="metric"><span class="k">BUS</span><span class="v" id="m-bus">0</span></div>
+        <div class="metric"><span class="k">UPTIME</span><span class="v" id="m-uptime">00:00</span></div>
+      </div>
+      <div class="mode-controls">
+        <button class="btn active" data-view="unified">All Layers</button>
+        <button class="btn" data-view="sim">3D Lab Sim</button>
+        <button class="btn" data-view="constellation">Agent/Hyp Graph</button>
+        <a class="btn" href="https://github.com/Dikshu143644/project-aerovox" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </div>
+    </header>
+
+    <div class="sim-banner">DIGITAL SIMULATION &amp; LIVE RESEARCH TELEMETRY — NOT A PHYSICAL HARDWARE PROTOTYPE</div>
+
+    <aside class="panel panel-left">
+      <div class="panel-tabs">
+        <button class="tab active" data-ltab="roster">Agents</button>
+        <button class="tab" data-ltab="phases">STATE.md</button>
+        <button class="tab" data-ltab="safety">Safety &amp; Tools</button>
+      </div>
+      <div class="panel-body" id="left-body"></div>
+    </aside>
+
+    <aside class="panel panel-right">
+      <div class="panel-tabs">
+        <button class="tab active" data-rtab="ledger">Live Stream</button>
+        <button class="tab" data-rtab="hypotheses">Hypotheses</button>
+        <button class="tab" data-rtab="physics">Sims</button>
+        <button class="tab" data-rtab="knowledge">Sources</button>
+      </div>
+      <div class="panel-body" id="right-body"></div>
+    </aside>
+
+    <footer class="bottombar">
+      <div class="sim-modes">
+        <span class="label">SIM MECHANISM:</span>
+        <button class="chip active" data-sim="photophoretic">A1 Photophoretic</button>
+        <button class="chip" data-sim="acoustic">A2 Acoustic MATD</button>
+        <button class="chip" data-sim="plasma">B1 fs-Plasma</button>
+        <button class="chip" data-sim="aerial">E1 Aerial Retro</button>
+        <button class="chip" data-sim="thermal">AEROVOX Thermal</button>
+      </div>
+      <div class="sim-readout" id="sim-readout">A1 Photophoretic Trap · Single/Multi-particle POV scanning · Ø 10 cm target</div>
+    </footer>
+
+    <div id="inspector" class="inspector hidden">
+      <div class="inspector-head">
+        <span id="insp-title">INSPECTOR</span>
+        <button class="btn" id="insp-close">✕</button>
+      </div>
+      <div class="inspector-body" id="insp-content"></div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
